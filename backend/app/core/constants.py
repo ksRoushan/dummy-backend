@@ -1,0 +1,2 @@
+
+MONTHS_HORIZON = 24
